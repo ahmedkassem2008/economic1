@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مبادئ الاقتصاد الجزئي | المراجعة الشاملة وبنك الـ 100 سؤال</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#4f46e5',
+              600: '#4338ca',
+              700: '#3730a3',
+              900: '#1e1b4b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Google Fonts: Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+    }
+    .option-btn {
+      transition: all 0.18s ease-in-out;
+    }
+    .option-btn:hover:not(:disabled) {
+      transform: translateY(-1px);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fadeIn {
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    .dark ::-webkit-scrollbar-thumb { background: #475569; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-300">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-blue-500 flex items-center justify-center text-white font-extrabold text-lg shadow-md">
+          ∑
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white leading-tight">مبادئ الاقتصاد الجزئي</h1>
+          <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">الفصول (3 - 6) • مراجعة مركزة + 100 سؤال تفاعلي</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <nav class="hidden md:flex items-center bg-slate-100 dark:bg-slate-800 p-1 rounded-xl">
+          <button onclick="switchTab('review')" id="nav-review-desk" class="px-4 py-1.5 rounded-lg text-sm font-bold transition bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-300 shadow-sm">
+            المراجعة السريعة
+          </button>
+          <button onclick="switchTab('quiz')" id="nav-quiz-desk" class="px-4 py-1.5 rounded-lg text-sm font-bold transition text-slate-600 dark:text-slate-300 hover:text-indigo-600">
+            بنك الـ 100 سؤال
+          </button>
+        </nav>
+
+        <button onclick="toggleTheme()" title="تبديل الوضع الليلي/النهاري" class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-amber-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
+          <span id="theme-icon" class="text-lg leading-none">🌙</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Tabs -->
+    <div class="md:hidden px-4 pb-3 flex gap-2">
+      <button onclick="switchTab('review')" id="nav-review-mob" class="flex-1 py-2 rounded-xl text-sm font-bold transition bg-indigo-600 text-white shadow-sm">
+        المراجعة السريعة
+      </button>
+      <button onclick="switchTab('quiz')" id="nav-quiz-mob" class="flex-1 py-2 rounded-xl text-sm font-bold transition bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-200">
+        بنك الـ 100 سؤال
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- ==================== TAB 1: REVIEW SECTION ==================== -->
+    <section id="tab-review" class="animate-fadeIn space-y-6">
+      <!-- Hero Banner -->
+      <div class="rounded-2xl bg-gradient-to-l from-indigo-600 via-blue-600 to-cyan-600 text-white p-6 sm:p-8 shadow-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="space-y-2 max-w-2xl">
+          <span class="inline-block px-3 py-1 rounded-full bg-white/20 text-xs font-bold backdrop-blur-sm">كبسولة الفصول 3 إلى 6</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold">ملخص القواعد والقوانين والفخاخ الامتحانية</h2>
+          <p class="text-blue-100 text-sm sm:text-base leading-relaxed">
+            ملخص التنين لضمان التسعين 🤣😂
+          </p>
+        </div>
+        <button onclick="switchTab('quiz')" class="shrink-0 px-6 py-3 rounded-xl bg-white text-indigo-700 font-extrabold text-sm sm:text-base shadow-md hover:bg-indigo-50 transition">
+          ابدأ حل الـ 100 سؤال ←
+        </button>
+      </div>
+
+      <!-- Review Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Chapter 3: Demand -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-extrabold text-indigo-600 dark:text-indigo-400">الفصل الثالث: نظرية طلب المستهلك</h3>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 font-bold">الطلب</span>
+          </div>
+          <div class="space-y-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+            <div class="p-3 rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/60">
+              <strong class="text-amber-800 dark:text-amber-300 block mb-1">⚡ الفرق الذهبي (فخ امتحاني متكرر):</strong>
+              <ul class="list-disc list-inside space-y-1">
+                <li><strong>تغير الكمية المطلوبة (تمدد/انكماش):</strong> سببه الوحيد تغير <u>سعر السلعة نفسها</u> ← <strong>تحرك على نفس المنحنى</strong>.</li>
+                <li><strong>تغير الطلب (زيادة/نقص):</strong> سببه تغير <u>العوامل الأخرى</u> (الدخل، الأذواق، أسعار السلع البديلة/المكملة) ← <strong>انتقال المنحنى بالكامل</strong> (يمين للزيادة، يسار للنقص).</li>
+              </ul>
+            </div>
+            <ul class="list-disc list-inside space-y-1.5">
+              <li><strong>السلع البديلة (شاي/قهوة):</strong> علاقة <strong>طردية</strong> (ارتفاع سعر البديل ← زيادة الطلب على السلعة الأصلية).</li>
+              <li><strong>السلع المكملة (سيارة/بنزين):</strong> علاقة <strong>عكسية</strong> (ارتفاع سعر المكمل ← انخفاض الطلب على السلعة الأصلية).</li>
+              <li><strong>تفسير الميل السالب لقانون الطلب:</strong> يرجع إلى <strong>أثر الإحلال</strong> و<strong>أثر الدخل</strong>.</li>
+              <li><strong>الاستثناءات (ميل موجب):</strong> <strong>سلعة جيفن</strong> (أثر الدخل السلبي أقوى من أثر الإحلال الإيجابي) و<strong>السلع التفاخرية</strong>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Chapter 4: Supply -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-extrabold text-emerald-600 dark:text-emerald-400">الفصل الرابع: نظرية العرض</h3>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 font-bold">العرض</span>
+          </div>
+          <div class="space-y-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+            <p><strong>قانون العرض:</strong> علاقة <strong>طردية</strong> بين سعر السلعة والكمية المعروضة منها مع ثبات العوامل الأخرى.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800/50">
+                <strong class="text-emerald-700 dark:text-emerald-300 block mb-1">عوامل تزيد العرض (يميناً):</strong>
+                <ul class="list-disc list-inside text-xs space-y-1">
+                  <li>التقدم التكنولوجي</li>
+                  <li>الإعانات الحكومية للمنتجين</li>
+                  <li>انخفاض أسعار عوامل الإنتاج</li>
+                  <li>انخفاض أسعار السلع البديلة إنتاجياً</li>
+                </ul>
+              </div>
+              <div class="p-3 rounded-xl bg-rose-50 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-800/50">
+                <strong class="text-rose-700 dark:text-rose-300 block mb-1">عوامل تنقص العرض (يساراً):</strong>
+                <ul class="list-disc list-inside text-xs space-y-1">
+                  <li>الضرائب غير المباشرة على الإنتاج</li>
+                  <li>ارتفاع الأجور وأسعار الخامات</li>
+                  <li>ارتفاع أسعار السلع الأخرى المنافسة</li>
+                  <li>انخفاض عدد المنتجين</li>
+                </ul>
+              </div>
+            </div>
+            <p class="text-xs text-slate-500 dark:text-slate-400">
+              <strong>ملاحظة:</strong> قد تختلف الكمية المعروضة عن الكمية المنتجة بسبب: التخزين، القابلية للتلف، الاستهلاك الذاتي، والتجارة الدولية.
+            </p>
+          </div>
+        </div>
+
+        <!-- Chapter 5: Equilibrium -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-extrabold text-blue-600 dark:text-blue-400">الفصل الخامس: توازن السوق وتطبيقاته</h3>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-blue-50 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 font-bold">التوازن</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs sm:text-sm text-right border-collapse">
+              <thead>
+                <tr class="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">
+                  <th class="p-2.5 rounded-tr-lg border border-slate-200 dark:border-slate-700">الحالة</th>
+                  <th class="p-2.5 border border-slate-200 dark:border-slate-700">السعر التوازني (ث)</th>
+                  <th class="p-2.5 rounded-tl-lg border border-slate-200 dark:border-slate-700">الكمية التوازنية (ك)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+                <tr><td class="p-2 font-semibold">زيادة الطلب فقط</td><td class="p-2 text-emerald-600 font-bold">يرتفع ↑</td><td class="p-2 text-emerald-600 font-bold">تزيد ↑</td></tr>
+                <tr><td class="p-2 font-semibold">نقص الطلب فقط</td><td class="p-2 text-rose-600 font-bold">ينخفض ↓</td><td class="p-2 text-rose-600 font-bold">تقل ↓</td></tr>
+                <tr><td class="p-2 font-semibold">زيادة العرض فقط</td><td class="p-2 text-rose-600 font-bold">ينخفض ↓</td><td class="p-2 text-emerald-600 font-bold">تزيد ↑</td></tr>
+                <tr><td class="p-2 font-semibold">نقص العرض فقط</td><td class="p-2 text-emerald-600 font-bold">يرتفع ↑</td><td class="p-2 text-rose-600 font-bold">تقل ↓</td></tr>
+                <tr><td class="p-2 font-semibold">زيادة الطلب + زيادة العرض</td><td class="p-2 text-amber-600 font-bold">غير محدد ؟</td><td class="p-2 text-emerald-600 font-bold">تزيد حتماً ↑</td></tr>
+                <tr><td class="p-2 font-semibold">زيادة الطلب + نقص العرض</td><td class="p-2 text-emerald-600 font-bold">يرتفع حتماً ↑</td><td class="p-2 text-amber-600 font-bold">غير محددة ؟</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="text-xs sm:text-sm space-y-1.5 text-slate-700 dark:text-slate-300">
+            <p><strong>• شرط التوازن:</strong> تساوي الكمية المطلوبة مع الكمية المعروضة (ك ط = ك ع).</p>
+            <p><strong>• الحد الأقصى للسعر (سقف سعري):</strong> فعال إذا كان <u>أقل</u> من التوازن ← يسبب <strong>فائض طلب</strong> (عجز/سوق سوداء).</p>
+            <p><strong>• الحد الأدنى للسعر (أرضية سعرية):</strong> فعال إذا كان <u>أعلى</u> من التوازن ← يسبب <strong>فائض عرض</strong> (بطالة في سوق العمل).</p>
+            <p><strong>• عبء الضريبة:</strong> يتحمل الطرف <strong>الأقل مرونة</strong> النصيب الأكبر من الضريبة غير المباشرة.</p>
+          </div>
+        </div>
+
+        <!-- Chapter 6: Elasticity -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-extrabold text-purple-600 dark:text-purple-400">الفصل السادس: مرونات الطلب والعرض</h3>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-purple-50 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 font-bold">المرونات</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-bold" dir="rtl">
+            <div class="p-2.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-center">م ط ث = (Δ ك ط ÷ Δ ث) × (ث1 ÷ ك ط1)</div>
+            <div class="p-2.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-center">م ط ل = (Δ ك ط ÷ Δ ل) × (ل1 ÷ ك ط1)</div>
+            <div class="p-2.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-center">م ط ق = (Δ ك س ÷ Δ ث ص) × (ث ص1 ÷ ك س1)</div>
+            <div class="p-2.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-center">م ع ث = (Δ ك ع ÷ Δ ث) × (ث1 ÷ ك ع1)</div>
+          </div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 flex flex-wrap gap-x-3 gap-y-1 justify-center">
+            <span><strong>م ط ث:</strong> مرونة الطلب السعرية</span>
+            <span><strong>م ط ل:</strong> مرونة الطلب الدخلية</span>
+            <span><strong>م ط ق:</strong> مرونة الطلب التقاطعية</span>
+            <span><strong>م ع ث:</strong> مرونة العرض السعرية</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs text-right border-collapse">
+              <thead>
+                <tr class="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">
+                  <th class="p-2 border border-slate-200 dark:border-slate-700">درجة المرونة (|م ط ث|)</th>
+                  <th class="p-2 border border-slate-200 dark:border-slate-700">أثر رفع السعر على الإيراد الكلي</th>
+                  <th class="p-2 border border-slate-200 dark:border-slate-700">أثر خفض السعر على الإيراد الكلي</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+                <tr><td class="p-2 font-bold">مرن (أكبر من 1)</td><td class="p-2 text-rose-600 font-bold">ينخفض الإيراد الكلي</td><td class="p-2 text-emerald-600 font-bold">يزداد الإيراد الكلي</td></tr>
+                <tr><td class="p-2 font-bold">غير مرن (أقل من 1)</td><td class="p-2 text-emerald-600 font-bold">يزداد الإيراد الكلي</td><td class="p-2 text-rose-600 font-bold">ينخفض الإيراد الكلي</td></tr>
+                <tr><td class="p-2 font-bold">متكافئ (يساوي 1)</td><td class="p-2 text-slate-500 font-bold">ثابت لا يتغير</td><td class="p-2 text-slate-500 font-bold">ثابت لا يتغير</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="text-xs text-slate-600 dark:text-slate-300 bg-purple-50 dark:bg-purple-950/30 p-3 rounded-xl border border-purple-200 dark:border-purple-800/50">
+            <strong>فخ امتحاني:</strong> على منحنى الطلب الخطي سالب الميل، المرونة <u>تتغير</u> من نقطة لأخرى (أكبر من 1 في النصف العلوي، تساوي 1 في المنتصف، أقل من 1 في النصف السفلي). أما أي منحنى عرض خطي <strong>يبدأ من نقطة الأصل</strong> فمرونته تساوي <strong>1 دائماً</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: QUIZ SECTION ==================== -->
+    <section id="tab-quiz" class="hidden animate-fadeIn space-y-6">
+      <!-- Stats Dashboard -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-700/60 text-center">
+            <div class="text-xs text-slate-500 dark:text-slate-400 font-semibold">الإجابات الصحيحة</div>
+            <div id="stat-correct" class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-0.5">0</div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-700/60 text-center">
+            <div class="text-xs text-slate-500 dark:text-slate-400 font-semibold">الإجابات الخاطئة</div>
+            <div id="stat-wrong" class="text-2xl font-extrabold text-rose-600 dark:text-rose-400 mt-0.5">0</div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-700/60 text-center">
+            <div class="text-xs text-slate-500 dark:text-slate-400 font-semibold">تم الحل</div>
+            <div id="stat-answered" class="text-2xl font-extrabold text-indigo-600 dark:text-indigo-400 mt-0.5">0 / 100</div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-700/60 text-center">
+            <div class="text-xs text-slate-500 dark:text-slate-400 font-semibold">نسبة الدقة</div>
+            <div id="stat-accuracy" class="text-2xl font-extrabold text-blue-600 dark:text-blue-400 mt-0.5">0%</div>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div>
+          <div class="flex justify-between text-xs font-bold text-slate-500 dark:text-slate-400 mb-1.5">
+            <span>تقدمك في بنك الأسئلة الكلي (100 سؤال)</span>
+            <span id="progress-text">0%</span>
+          </div>
+          <div class="w-full h-3 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+            <div id="progress-bar" class="h-full bg-gradient-to-l from-emerald-500 via-blue-500 to-indigo-600 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filters & Actions -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col lg:flex-row gap-4 justify-between items-stretch lg:items-center">
+        <div class="flex flex-wrap gap-2 items-center">
+          <span class="text-xs font-bold text-slate-500 dark:text-slate-400 ml-1">المستوى:</span>
+          <select id="filter-level" onchange="renderQuestions()" class="px-3 py-2 rounded-xl text-sm font-bold bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="all">الكل (100 سؤال)</option>
+            <option value="easy">سهل (1 - 25)</option>
+            <option value="medium">متوسط (26 - 50)</option>
+            <option value="hard">صعب (51 - 75)</option>
+            <option value="advanced">مستويات عليا (76 - 100)</option>
+          </select>
+
+          <span class="text-xs font-bold text-slate-500 dark:text-slate-400 mr-2 ml-1">الفصل:</span>
+          <select id="filter-chapter" onchange="renderQuestions()" class="px-3 py-2 rounded-xl text-sm font-bold bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="all">جميع الفصول (3 - 6)</option>
+            <option value="demand">الفصل 3: الطلب</option>
+            <option value="supply">الفصل 4: العرض</option>
+            <option value="equilibrium">الفصل 5: التوازن</option>
+            <option value="elasticity">الفصل 6: المرونات</option>
+          </select>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button onclick="toggleMistakesOnly()" id="btn-mistakes" class="px-4 py-2 rounded-xl text-sm font-bold bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800/60 hover:bg-rose-100 dark:hover:bg-rose-900/50 transition">
+            مراجعة أخطائي فقط (0)
+          </button>
+          <button onclick="resetQuiz()" class="px-4 py-2 rounded-xl text-sm font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
+            إعادة الاختبار
+          </button>
+        </div>
+      </div>
+
+      <!-- Questions Container -->
+      <div id="questions-container" class="space-y-4"></div>
+    </section>
+
+  </main>
+
+  <!-- Custom Reset Confirmation Modal (No native confirm/alert) -->
+  <div id="reset-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl max-w-sm w-full p-6 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-4 animate-fadeIn">
+      <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">إعادة الاختبار من البداية؟</h3>
+      <p class="text-sm text-slate-600 dark:text-slate-300">سيتم مسح جميع إجاباتك الحالية والنتائج للبدء من جديد.</p>
+      <div class="flex gap-3 justify-end">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-xl text-sm font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">إلغاء</button>
+        <button onclick="confirmResetQuiz()" class="px-4 py-2 rounded-xl text-sm font-bold bg-rose-600 text-white hover:bg-rose-700">نعم، إعادة ضبط</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 mt-8 border-t border-slate-200 dark:border-slate-800 text-center text-xs text-slate-500 dark:text-slate-400">
+    <p>منصة تفاعلية تعليمية لمادة مبادئ الاقتصاد الجزئي (الفصول 3، 4، 5، 6) • جميع الإجابات والبراهين مراجعة علمياً بدقة.</p>
+    <p class="mt-2 text-sm font-extrabold text-indigo-600 dark:text-indigo-400">إعداد: أحمد قاسم</p>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // BANK OF 100 VERIFIED MICROECONOMICS QUESTIONS (CHAPTERS 3, 4, 5, 6)
+    // =========================================================================
+    const QUESTIONS = [
+      // -------------------- LEVEL 1: EASY (1 - 25) --------------------
+      {
+        id: 1, level: "easy", chapter: "demand", type: "mcq",
+        q: "يشير الانتقال من نقطة إلى أخرى على نفس منحنى الطلب على القهوة إلى:",
+        options: ["تغير أذواق المستهلكين", "تغير أسعار الشاي", "تغير سعر القهوة نفسها", "تغير دخول المستهلكين"],
+        answer: 2,
+        explanation: "تغير سعر السلعة نفسها هو العامل الوحيد الذي يؤدي إلى التحرك من نقطة إلى أخرى على نفس منحنى الطلب (تمدد أو انكماش)، بينما تغير الأذواق أو الدخل أو أسعار السلع الأخرى ينقل المنحنى بالكامل."
+      },
+      {
+        id: 2, level: "easy", chapter: "demand", type: "mcq",
+        q: "إذا ارتفع سعر السلعة (س) مع بقاء العوامل الأخرى ثابتة، فإن قانون الطلب ينص على:",
+        options: ["زيادة الطلب على السلعة", "نقص الطلب على السلعة", "زيادة الكمية المطلوبة من السلعة", "نقص الكمية المطلوبة من السلعة"],
+        answer: 3,
+        explanation: "ينص قانون الطلب على وجود علاقة عكسية بين سعر السلعة والكمية المطلوبة منها (وليس الطلب الكلي) مع ثبات العوامل الأخرى."
+      },
+      {
+        id: 3, level: "easy", chapter: "demand", type: "mcq",
+        q: "إذا كانت السلعتان (أ) و(ب) بديلتين، فإن ارتفاع سعر السلعة (أ) يؤدي إلى:",
+        options: ["زيادة الطلب على السلعة (ب)", "نقص الطلب على السلعة (ب)", "ثبات الطلب على السلعة (ب)", "نقص الكمية المطلوبة من السلعة (ب)"],
+        answer: 0,
+        explanation: "السلع البديلة ترتبط بعلاقة طردية؛ ارتفاع سعر السلعة (أ) يجعل المستهلكين يتحولون إلى البديل الأرخص نسبياً (ب) فيزداد الطلب عليها."
+      },
+      {
+        id: 4, level: "easy", chapter: "demand", type: "mcq",
+        q: "عند تمثيل منحنى الطلب بيانياً، نفترض أن الأذواق والدخول وأسعار السلع الأخرى:",
+        options: ["تتغير بنفس نسبة تغير السعر", "تظل ثابتة لا تتغير", "لا أهمية لها في الاقتصاد", "تتغير عكسياً مع السعر"],
+        answer: 1,
+        explanation: "شرط 'مع بقاء العوامل الأخرى على حالها' ضروري لعزل أثر سعر السلعة نفسها على الكمية المطلوبة عند رسم منحنى الطلب."
+      },
+      {
+        id: 5, level: "easy", chapter: "demand", type: "mcq",
+        q: "السلع التي تُستخدم معاً لإشباع حاجة واحدة (مثل الشاي والسكر) تُسمى:",
+        options: ["سلعاً بديلة", "سلعاً مستقلة", "سلعاً مكملة", "سلعاً دنيا"],
+        answer: 2,
+        explanation: "السلع المكملة تُستهلك سوياً (مثل السيارة والبنزين، الشاي والسكر) وتؤثر أسعارها في بعضها البعض بعلاقة عكسية."
+      },
+      {
+        id: 6, level: "easy", chapter: "demand", type: "mcq",
+        q: "انتقال منحنى الطلب بأكمله جهة اليمين يُعبّر عن:",
+        options: ["تمدد الطلب", "انكماش الطلب", "زيادة الطلب", "نقص الطلب"],
+        answer: 2,
+        explanation: "انتقال منحنى الطلب لليمين يعني زيادة الطلب (طلب كمية أكبر عند كل سعر)، أما التمدد والانكماش فيحدثان على نفس المنحنى."
+      },
+      {
+        id: 7, level: "easy", chapter: "demand", type: "mcq",
+        q: "يُقاس منحنى طلب السوق بيانياً عن طريق:",
+        options: ["التجميع الرأسي لمنحنيات طلب الأفراد", "التجميع الأفقي لمنحنيات طلب الأفراد", "متوسط أسعار السوق", "ضرب الكمية في السعر"],
+        answer: 1,
+        explanation: "لأن الكميات توضع على المحور الأفقي، فإن طلب السوق يساوي مجموع الكميات التي يطلبها جميع المستهلكين عند كل سعر (تجميع أفقي)."
+      },
+      {
+        id: 8, level: "easy", chapter: "supply", type: "mcq",
+        q: "ينص قانون العرض على وجود علاقة ........... بين الكمية المعروضة من السلعة وسعرها مع ثبات العوامل الأخرى:",
+        options: ["عكسية", "طردية", "مستقلة", "ثابتة"],
+        answer: 1,
+        explanation: "ارتفاع السعر يحفز المنتجين على عرض كميات أكبر لزيادة الأرباح، والعكس صحيح، لذا فالعلاقة طردية."
+      },
+      {
+        id: 9, level: "easy", chapter: "supply", type: "mcq",
+        q: "أي من العوامل التالية يؤدي إلى زيادة عرض القمح (انتقال منحنى العرض لليمين)؟",
+        options: ["ارتفاع سعر القمح", "زيادة الضرائب على مزارعي القمح", "إدخال تحسينات تكنولوجية في زراعة القمح", "ارتفاع أجور عمال الزراعة"],
+        answer: 2,
+        explanation: "التحسن التكنولوجي يخفض تكلفة الإنتاج فيزيد العرض وينتقل المنحنى لليمين. أما ارتفاع سعر القمح فيسبب تمدداً على نفس المنحنى."
+      },
+      {
+        id: 10, level: "easy", chapter: "supply", type: "mcq",
+        q: "التحرك على نفس منحنى العرض إلى أعلى نتيجة ارتفاع سعر السلعة يُسمى:",
+        options: ["زيادة العرض", "نقص العرض", "تمدد العرض", "انكماش العرض"],
+        answer: 2,
+        explanation: "ارتفاع السعر يرفع الكمية المعروضة بالتحرك لأعلى على نفس منحنى العرض وهو ما يُعرف بتمدد العرض."
+      },
+      {
+        id: 11, level: "easy", chapter: "supply", type: "mcq",
+        q: "من المتوقع أن يزداد عرض سلعة ما إذا قامت الحكومة بـ:",
+        options: ["فرض ضريبة جديدة على المنتجين", "زيادة معدل الإعانة الممنوحة للمنتجين", "إلغاء الإعانة عن المنتجين", "فرض حد أقصى للسعر"],
+        answer: 1,
+        explanation: "الإعانات الحكومية تقلل التكاليف الفعلية على المنتجين، مما يشجعهم على زيادة الإنتاج والعرض."
+      },
+      {
+        id: 12, level: "easy", chapter: "equilibrium", type: "mcq",
+        q: "يتحدد سعر التوازن عند نقطة تقاطع الطلب مع العرض، وعند هذا السعر يكون:",
+        options: ["فائض الطلب موجباً", "فائض العرض موجباً", "الكمية المطلوبة أكبر من الكمية المعروضة", "الفرق بين الكمية المطلوبة والمعروضة يساوي صفراً"],
+        answer: 3,
+        explanation: "شرط التوازن الأساسي في السوق هو تساوي الكمية المطلوبة مع الكمية المعروضة (Qd = Qs)، أي أن الفرق بينهما صفر."
+      },
+      {
+        id: 13, level: "easy", chapter: "equilibrium", type: "mcq",
+        q: "إذا كان السعر الفعلي في السوق أقل من سعر التوازن، فإننا نواجه حالة:",
+        options: ["فائض عرض", "فائض طلب (عجز)", "توازن مستقر", "زيادة في المخزون"],
+        answer: 1,
+        explanation: "عند سعر أقل من التوازن تزيد رغبة المستهلكين في الشراء وتقل رغبة المنتجين في البيع (Qd > Qs)، فيحدث فائض طلب أو عجز."
+      },
+      {
+        id: 14, level: "easy", chapter: "equilibrium", type: "mcq",
+        q: "زيادة الطلب على سلعة ما مع ثبات ظروف العرض يؤدي بصفة عامة إلى:",
+        options: ["ارتفاع سعر التوازن وزيادة كمية التوازن", "انخفاض سعر التوازن ونقص كمية التوازن", "ارتفاع سعر التوازن ونقص كمية التوازن", "انخفاض سعر التوازن وزيادة كمية التوازن"],
+        answer: 0,
+        explanation: "عند تغير الطلب فقط مع ثبات العرض، يتحرك كل من سعر التوازن وكمية التوازن في نفس اتجاه تغير الطلب (كلاهما يرتفع)."
+      },
+      {
+        id: 15, level: "easy", chapter: "equilibrium", type: "mcq",
+        q: "إذا انخفضت أسعار عوامل الإنتاج لسلعة ما مع ثبات الطلب، فإن ذلك يؤدي إلى:",
+        options: ["زيادة كمية التوازن وانخفاض سعر التوازن", "نقص كمية التوازن وارتفاع سعر التوازن", "زيادة كل من سعر وكمية التوازن", "انخفاض كل من سعر وكمية التوازن"],
+        answer: 0,
+        explanation: "انخفاض أسعار عوامل الإنتاج يزيد العرض (ينتقل لليمين)، مما يؤدي إلى زيادة الكمية التوازنية وانخفاض السعر التوازني."
+      },
+      {
+        id: 16, level: "easy", chapter: "elasticity", type: "mcq",
+        q: "إذا ترتب على انخفاض سعر سلعة بنسبة 1% زيادة الكمية المطلوبة بنسبة 2%، فإن الطلب يكون:",
+        options: ["غير مرن (قليل المرونة)", "مرناً (كبير المرونة)", "عديم المرونة", "متكافئ المرونة"],
+        answer: 1,
+        explanation: "القيمة المطلقة للمرونة = 2% ÷ 1% = 2، وبما أنها أكبر من الواحد الصحيح فالطلب مرن."
+      },
+      {
+        id: 17, level: "easy", chapter: "elasticity", type: "mcq",
+        q: "مرونة الطلب على دواء ضروري جداً ليس له أي بديل تكون عادةً:",
+        options: ["لا نهائية المرونة", "كبيرة المرونة", "متكافئة المرونة", "عديمة المرونة (تساوي صفراً)"],
+        answer: 3,
+        explanation: "السلعة الضرورية جداً التي ليس لها بدائل يشتريها المستهلك بنفس الكمية مهما تغير سعرها، فتكون مرونتها صفراً (عديمة المرونة)."
+      },
+      {
+        id: 18, level: "easy", chapter: "elasticity", type: "mcq",
+        q: "تُقاس درجة استجابة الطلب على سلعة (أ) للتغير في سعر سلعة أخرى (ب) باستخدام:",
+        options: ["مرونة الطلب السعرية", "مرونة الطلب الدخلية", "مرونة الطلب التقاطعية", "مرونة العرض السعرية"],
+        answer: 2,
+        explanation: "مرونة الطلب التقاطعية (أو التبادلية) هي التي تقيس العلاقة بين كمية سلعة وسعر سلعة أخرى."
+      },
+      {
+        id: 19, level: "easy", chapter: "elasticity", type: "mcq",
+        q: "إذا كانت إشارة مرونة الطلب الدخلية موجبة وأكبر من الواحد الصحيح، فإن السلعة تُصنّف كسلعة:",
+        options: ["ضرورية", "كمالية", "دنيا (رديئة)", "مستقلة"],
+        answer: 1,
+        explanation: "المرونة الدخلية > 1 تعني أن نسبة زيادة الكمية المطلوبة أكبر من نسبة زيادة الدخل، وهي سمة السلع الكمالية."
+      },
+      {
+        id: 20, level: "easy", chapter: "elasticity", type: "mcq",
+        q: "يأخذ منحنى الطلب عديم المرونة شكل خط مستقيم:",
+        options: ["أفقي موازٍ لمحور الكمية", "رأسي موازٍ لمحور السعر", "سالب الميل", "قطع زائد قائم"],
+        answer: 1,
+        explanation: "المنحنى الرأسي يعني أن الكمية المطلوبة ثابتة تماماً مهما تغير السعر (ΔQ = 0)، أي أن المرونة تساوي صفراً."
+      },
+      {
+        id: 21, level: "easy", chapter: "elasticity", type: "tf",
+        q: "صواب أم خطأ: ترتبط مرونة العرض السعرية طردياً مع طول الفترة الزمنية.",
+        options: ["صح", "خطأ"],
+        answer: 0,
+        explanation: "كلما طالت الفترة الزمنية تمكن المنتجون من تعديل طاقتهم الإنتاجية وتغيير حجم العرض بسهولة أكبر، فتزداد مرونة العرض."
+      },
+      {
+        id: 22, level: "easy", chapter: "demand", type: "tf",
+        q: "صواب أم خطأ: يؤدي انخفاض أسعار السلع المكملة إلى انخفاض الطلب على السلعة الأصلية.",
+        options: ["صح", "خطأ"],
+        answer: 1,
+        explanation: "العلاقة مع السلع المكملة عكسية؛ فانخفاض سعر المكمل (مثل البنزين) يؤدي إلى زيادة الطلب على السلعة الأصلية (مثل السيارات) وليس انخفاضه."
+      },
+      {
+        id: 23, level: "easy", chapter: "supply", type: "tf",
+        q: "صواب أم خطأ: من الضروري دائماً أن تتساوى الكمية المعروضة مع الكمية المنتجة من أي سلعة.",
+        options: ["صح", "خطأ"],
+        answer: 1,
+        explanation: "قد تختلف الكمية المعروضة عن المنتجة بسبب التخزين، القابلية للتلف، الاستهلاك الذاتي للمنتجين، والتجارة الدولية."
+      },
+      {
+        id: 24, level: "easy", chapter: "elasticity", type: "tf",
+        q: "صواب أم خطأ: إذا كانت مرونة الطلب التقاطعية سالبة، فإن ذلك يدل على أن السلعتين بديلتان.",
+        options: ["صح", "خطأ"],
+        answer: 1,
+        explanation: "الإشارة السالبة للمرونة التقاطعية تدل على أن السلعتين مكملتان (علاقة عكسية)، أما البديلتان فإشارتهما موجبة."
+      },
+      {
+        id: 25, level: "easy", chapter: "equilibrium", type: "tf",
+        q: "صواب أم خطأ: سعر التوازن هو السعر الذي لا يوجد عنده دافع للتغير (يميل إلى الاستقرار).",
+        options: ["صح", "خطأ"],
+        answer: 0,
+        explanation: "عند سعر التوازن يتفق المشترون والبائعون على نفس الكمية فلا يوجد فائض طلب ولا فائض عرض، لذا يستقر السعر."
+      },
+
+      // -------------------- LEVEL 2: MEDIUM (26 - 50) --------------------
+      {
+        id: 26, level: "medium", chapter: "demand", type: "mcq",
+        q: "السلعة التي يقل الطلب عليها عند زيادة دخل المستهلك تُسمى سلعة:",
+        options: ["عادية", "كمالية", "دنيا (رديئة)", "مكملة"],
+        answer: 2,
+        explanation: "السلعة الدنيا (الرديئة) ترتبط بعلاقة عكسية مع الدخل؛ فعندما يزيد دخل المستهلك يتحول عنها إلى سلع أعلى جودة."
+      },
+      {
+        id: 27, level: "medium", chapter: "demand", type: "mcq",
+        q: "يرجع الانحدار السالب لمنحنى الطلب (من أعلى اليسار إلى أسفل اليمين) إلى:",
+        options: ["قانون العرض فقط", "أثر الإحلال وأثر الدخل", "ارتفاع تكاليف الإنتاج", "زيادة الضرائب"],
+        answer: 1,
+        explanation: "عندما ينخفض سعر السلعة تصبح أرخص نسبياً (أثر الإحلال) وتزيد القوة الشرائية لدخل المستهلك (أثر الدخل)، فتزيد الكمية المطلوبة."
+      },
+      {
+        id: 28, level: "medium", chapter: "demand", type: "mcq",
+        q: "إذا توقع المستهلكون ارتفاع سعر سلعة ما في المستقبل القريب، فإن ذلك يؤدي حالياً إلى:",
+        options: ["انتقال منحنى الطلب لليسار", "انتقال منحنى الطلب لليمين", "التحرك لأسفل على نفس منحنى الطلب", "عدم تغير الطلب الحالي"],
+        answer: 1,
+        explanation: "توقعات ارتفاع السعر مستقبلاً تدفع المستهلكين للشراء الآن قبل الغلاء، فيزداد الطلب الحالي وينتقل المنحنى لليمين."
+      },
+      {
+        id: 29, level: "medium", chapter: "demand", type: "mcq",
+        q: "أي من السلع التالية تُعد مثالاً على استثناء من قانون الطلب (منحنى طلب موجب الميل)؟",
+        options: ["الخبز المدعم العادي", "السيارات الاقتصادية", "السلع التفاخرية (الماس والتحف النادرة)", "الهواتف المتوسطة"],
+        answer: 2,
+        explanation: "في السلع التفاخرية، ارتفاع السعر يزيد من جاذبيتها كرمز للمكانة الاجتماعية، مما قد يزيد الكمية المطلوبة منها."
+      },
+      {
+        id: 30, level: "medium", chapter: "supply", type: "mcq",
+        q: "إذا ارتفع سعر الذرة (وهي بديل إنتاجي يمكن للمزارع زراعته بدلاً من القمح)، فإن عرض القمح:",
+        options: ["يزداد وينتقل لليمين", "ينقص وينتقل لليسار", "يبقى ثابتاً ويتحرك على نفس المنحنى", "يصبح لا نهائي المرونة"],
+        answer: 1,
+        explanation: "سيتحول المزارعون لزراعة الذرة الأكثر ربحية، مما يقلل المساحة المخصصة للقمح فينقص عرضه وينتقل منحناه لليسار."
+      },
+      {
+        id: 31, level: "medium", chapter: "supply", type: "mcq",
+        q: "فرض ضريبة غير مباشرة بمبلغ ثابت على كل وحدة منتجة يؤدي إلى انتقال منحنى العرض إلى:",
+        options: ["اليمين (أسفل)", "اليسار (أعلى)", "عدم الانتقال", "التحول إلى خط أفقي"],
+        answer: 1,
+        explanation: "الضريبة تمثل تكلفة إضافية على المنتج، فتقلل الكمية المعروضة عند كل سعر وينتقل منحنى العرض لليسار أو لأعلى."
+      },
+      {
+        id: 32, level: "medium", chapter: "supply", type: "mcq",
+        q: "ما هو الشرط اللازم لحدوث 'توسع' أو 'زيادة' في عرض سلعة ما؟",
+        options: ["ارتفاع سعر السلعة نفسها", "انخفاض سعر السلعة نفسها", "حدوث تغير مواتٍ في أحد عوامل العرض غير السعر", "زيادة أذواق المستهلكين"],
+        answer: 2,
+        explanation: "الزيادة في العرض تعني انتقال المنحنى لليمين نتيجة عامل خارجي غير السعر (كالتكنولوجيا أو انخفاض الأجور أو الإعانات)."
+      },
+      {
+        id: 33, level: "medium", chapter: "equilibrium", type: "mcq",
+        q: "إذا كانت دالة الطلب Qd = 100 - 2P ودالة العرض Qs = 20 + 2P، فإن سعر التوازن هو:",
+        options: ["10", "20", "30", "40"],
+        answer: 1,
+        explanation: "بمساواة الدالتين: 100 - 2P = 20 + 2P ← 80 = 4P ← P = 20."
+      },
+      {
+        id: 34, level: "medium", chapter: "equilibrium", type: "mcq",
+        q: "في السؤال السابق (Qd = 100 - 2P و Qs = 20 + 2P)، ما هي كمية التوازن؟",
+        options: ["40", "50", "60", "80"],
+        answer: 2,
+        explanation: "بالتعويض بسعر التوازن (P = 20) في أي دالة: Qd = 100 - 2(20) = 60 وحدة."
+      },
+      {
+        id: 35, level: "medium", chapter: "equilibrium", type: "mcq",
+        q: "في نفس السوق السابق، إذا تحدد السعر إدارياً عند P = 10، فإن النتيجة هي:",
+        options: ["فائض عرض قدره 40 وحدة", "فائض طلب قدره 40 وحدة", "فائض طلب قدره 20 وحدة", "توازن السوق"],
+        answer: 1,
+        explanation: "عند P = 10: الكمية المطلوبة = 100 - 20 = 80، والمعروضة = 20 + 20 = 40. إذن يوجد فائض طلب (عجز) = 80 - 40 = 40 وحدة."
+      },
+      {
+        id: 36, level: "medium", chapter: "equilibrium", type: "mcq",
+        q: "إذا فرضت الحكومة حداً أقصى للسعر (سقف سعري) أقل من سعر التوازن، فإن من الآثار المتوقعة:",
+        options: ["ظهور فائض عرض في السوق", "ظهور فائض طلب وسوق سوداء", "انخفاض الكمية المطلوبة", "تحقق الكفاءة الكاملة فوراً"],
+        answer: 1,
+        explanation: "السقف السعري الفعال (أقل من التوازن) يمنع السعر من الارتفاع لتصفية السوق، مما يولد عجزاً وطوابير وسوقاً سوداء."
+      },
+      {
+        id: 37, level: "medium", chapter: "equilibrium", type: "mcq",
+        q: "فرض حد أدنى للأجور أعلى من الأجر التوازني في سوق عمل تنافسي يؤدي إلى:",
+        options: ["عجز في العمالة", "بطالة (فائض عرض عمل)", "زيادة عدد العاملين حتماً", "انخفاض الأجور"],
+        answer: 1,
+        explanation: "الأرضية السعرية للأجور (فوق التوازن) ترفع عدد الباحثين عن عمل وتقلل طلب الشركات عليهم، مما يخلق بطالة."
+      },
+      {
+        id: 38, level: "medium", chapter: "equilibrium", type: "mcq",
+        q: "نقص العرض مع ثبات الطلب يؤدي إلى:",
+        options: ["ارتفاع السعر ونقص الكمية", "انخفاض السعر ونقص الكمية", "ارتفاع السعر وزيادة الكمية", "انخفاض السعر وزيادة الكمية"],
+        answer: 0,
+        explanation: "انتقال العرض لليسار مع ثبات الطلب يجعل الكمية أقل ويضغط على السعر للارتفاع."
+      },
+      {
+        id: 39, level: "medium", chapter: "elasticity", type: "mcq",
+        q: "إذا انخفض سعر سلعة من 10 إلى 8 جنيهات، فزادت الكمية المطلوبة من 100 إلى 110 وحدات، فإن مرونة الطلب السعرية (بطريقة النقطة الأولى) تساوي:",
+        options: ["-0.5 (غير مرن)", "-2.0 (مرن)", "-1.0 (متكافئ)", "-0.25 (غير مرن)"],
+        answer: 0,
+        explanation: "Ed = (ΔQ/ΔP) × (P1/Q1) = (10 / -2) × (10 / 100) = (-5) × (0.1) = -0.5، والقيمة المطلقة 0.5 < 1 (غير مرن)."
+      },
+      {
+        id: 40, level: "medium", chapter: "elasticity", type: "mcq",
+        q: "إذا كان الطلب على سلعة ما غير مرن، فإن قيام المنتج برفع سعر السلعة يؤدي إلى:",
+        options: ["انخفاض الإيراد الكلي", "زيادة الإيراد الكلي", "بقاء الإيراد الكلي ثابتاً", "وصول الإيراد إلى الصفر"],
+        answer: 1,
+        explanation: "في الطلب غير المرن تكون نسبة انخفاض الكمية أقل من نسبة رفع السعر، لذا يتحرك الإيراد الكلي طردياً مع السعر ويزداد."
+      },
+      {
+        id: 41, level: "medium", chapter: "elasticity", type: "mcq",
+        q: "إذا كان الطلب على سلعة ما مرناً، وأراد البائع زيادة إيراده الكلي فعليه أن:",
+        options: ["يرفع السعر", "يخفض السعر", "يثبت السعر", "يقلل الجودة"],
+        answer: 1,
+        explanation: "في الطلب المرن العلاقة عكسية بين السعر والإيراد الكلي؛ فخفض السعر يجذب كمية أكبر بنسبة تفوق نسبة الخفض فيزيد الإيراد."
+      },
+      {
+        id: 42, level: "medium", chapter: "elasticity", type: "mcq",
+        q: "متى يظل الإيراد الكلي للمنتج ثابتاً مهما تغير سعر السلعة؟",
+        options: ["عندما يكون الطلب مرناً", "عندما يكون الطلب غير مرن", "عندما يكون الطلب متكافئ المرونة (|Ed| = 1)", "عندما يكون الطلب عديم المرونة"],
+        answer: 2,
+        explanation: "عند المرونة المتكافئة (=1) تتعادل نسبة التغير في السعر مع نسبة التغير المعاكس في الكمية فيبقى حاصل الضرب (TR) ثابتاً."
+      },
+      {
+        id: 43, level: "medium", chapter: "elasticity", type: "mcq",
+        q: "إذا زاد دخل المستهلك من 1000 إلى 1200 جنيه، فانخفضت الكمية المطلوبة من سلعة ما من 50 إلى 45 وحدة، فإن مرونة الطلب الدخلية تساوي:",
+        options: ["+0.5 (سلعة ضرورية)", "-0.5 (سلعة دنيا)", "+2.0 (سلعة كمالية)", "-2.0 (سلعة دنيا)"],
+        answer: 1,
+        explanation: "Ey = (ΔQ/ΔY) × (Y1/Q1) = (-5 / 200) × (1000 / 50) = (-0.025) × 20 = -0.5. الإشارة السالبة تؤكد أنها سلعة دنيا (رديئة)."
+      },
+      {
+        id: 44, level: "medium", chapter: "elasticity", type: "mcq",
+        q: "إذا كانت المرونة التقاطعية بين السلعتين (X) و(Y) تساوي صفراً، فإن السلعتين:",
+        options: ["بديلتان", "مكملتان", "مستقلتان", "ضروريتان"],
+        answer: 2,
+        explanation: "صفرية المرونة التقاطعية تعني أن تغير سعر إحدى السلعتين لا يؤثر إطلاقاً على الطلب على الأخرى، فهما مستقلتان."
+      },
+      {
+        id: 45, level: "medium", chapter: "elasticity", type: "mcq",
+        q: "أي من العوامل التالية يجعل الطلب على السلعة أكثر مرونة؟",
+        options: ["انعدام البدائل القريبة", "أن تمثل السلعة نسبة ضئيلة جداً من الدخل", "توافر بدائل قريبة وكثيرة للسلعة", "قصر الفترة الزمنية"],
+        answer: 2,
+        explanation: "كلما زادت البدائل القريبة، سهل على المستهلك الاستغناء عن السلعة عند ارتفاع سعرها، فتزداد المرونة السعرية."
+      },
+      {
+        id: 46, level: "medium", chapter: "elasticity", type: "tf",
+        q: "صواب أم خطأ: منحنى الطلب الذي يأخذ شكل قطع زائد قائم يكون متكافئ المرونة عند جميع نقاطه.",
+        options: ["صح", "خطأ"],
+        answer: 0,
+        explanation: "منحنى القطع الزائد القائم (P × Q = ثابت) يتميز بأن الإيراد الكلي ثابت عند كل نقطة، وبالتالي مرونته تساوي 1 دائماً."
+      },
+      {
+        id: 47, level: "medium", chapter: "elasticity", type: "tf",
+        q: "صواب أم خطأ: إذا كانت مرونة الطلب الدخلية = +0.4، فإن السلعة تُعد كمالية.",
+        options: ["صح", "خطأ"],
+        answer: 1,
+        explanation: "القيمة الموجبة الأقل من 1 (بين 0 و 1) تعني أن السلعة ضرورية وليست كمالية."
+      },
+      {
+        id: 48, level: "medium", chapter: "equilibrium", type: "tf",
+        q: "صواب أم خطأ: يتحقق فائض العرض إذا كان السعر الفعلي أعلى من سعر التوازن.",
+        options: ["صح", "خطأ"],
+        answer: 0,
+        explanation: "عند سعر أعلى من التوازن تزيد الكمية المعروضة عن المطلوبة (Qs > Qd)، فيحدث فائض عرض."
+      },
+      {
+        id: 49, level: "medium", chapter: "demand", type: "tf",
+        q: "صواب أم خطأ: التغير في عدد السكان يؤدي إلى التحرك على نفس منحنى طلب السوق.",
+        options: ["صح", "خطأ"],
+        answer: 1,
+        explanation: "عدد السكان من العوامل الأخرى غير السعر، لذا يؤدي إلى انتقال منحنى طلب السوق بالكامل وليس التحرك عليه."
+      },
+      {
+        id: 50, level: "medium", chapter: "supply", type: "tf",
+        q: "صواب أم خطأ: منحنى العرض في الفترة القصيرة جداً (السوقية) يكون غالباً عديم المرونة (رأسياً).",
+        options: ["صح", "خطأ"],
+        answer: 0,
+        explanation: "في الفترة القصيرة جداً لا يمكن للمنتج تغيير كمية الإنتاج أو العرض استجابة لتغير السعر، فيكون العرض ثابتاً (مرونته صفر)."
+      },
+
+      // -------------------- LEVEL 3: HARD (51 - 75) --------------------
+      {
+        id: 51, level: "hard", chapter: "demand", type: "mcq",
+        q: "في حالة 'سلعة جيفن'، ما الذي يفسر ارتفاع الكمية المطلوبة عند ارتفاع سعرها؟",
+        options: ["أثر الإحلال أقوى من أثر الدخل", "أثر الدخل السلبي أقوى من أثر الإحلال الإيجابي", "السلعة كمالية جداً", "انعدام أثر الدخل تماماً"],
+        answer: 1,
+        explanation: "سلعة جيفن سلعة رديئة جداً تمثل حصة كبيرة من دخل الفقير؛ عند ارتفاع سعرها ينخفض دخله الحقيقي بشدة فيضطر لشراء المزيد منها بدلاً من السلع الأغلى، أي أن أثر الدخل (العكسي) يتغلب على أثر الإحلال."
+      },
+      {
+        id: 52, level: "hard", chapter: "demand", type: "mcq",
+        q: "إذا كانت دالة طلب السوق هي Qd = 60 - 3P، فإن أقصى كمية يطلبها المستهلكون (إذا كانت السلعة مجانية P=0) والسعر الذي ينعدم عنده الطلب هما:",
+        options: ["60 وحدة، و 20 جنيهاً", "20 وحدة، و 60 جنيهاً", "60 وحدة، و 10 جنيهات", "30 وحدة، و 20 جنيهاً"],
+        answer: 0,
+        explanation: "عند P=0 تكون Qd = 60. وعندما تنعدم الكمية (0 = 60 - 3P) يكون السعر P = 20 جنيهاً."
+      },
+      {
+        id: 53, level: "hard", chapter: "equilibrium", type: "mcq",
+        q: "إذا زاد الطلب وزاد العرض في آن واحد على سلعة ما، فماذا يحدث حتماً لوضع التوازن الجديد؟",
+        options: ["يرتفع السعر وتزيد الكمية", "تزيد الكمية حتماً بينما السعر غير محدد", "يرتفع السعر حتماً بينما الكمية غير محددة", "ينخفض السعر وتقل الكمية"],
+        answer: 1,
+        explanation: "كل من زيادة الطلب وزيادة العرض يرفعان الكمية التوازنية فهي تزيد حتماً. أما السعر فزيادة الطلب ترفعه وزيادة العرض تخفضه، فيتوقف أثره النهائي على أيهما زاد بمقدار أكبر."
+      },
+      {
+        id: 54, level: "hard", chapter: "equilibrium", type: "mcq",
+        q: "إذا زاد الطلب وانخفض العرض معاً في نفس السوق، فإن الأثر المؤكد هو:",
+        options: ["ارتفاع السعر حتماً، والكمية غير محددة", "انخفاض السعر حتماً، والكمية غير محددة", "زيادة الكمية حتماً، والسعر غير محدد", "ثبات السعر والكمية"],
+        answer: 0,
+        explanation: "زيادة الطلب ترفع السعر، ونقص العرض يرفع السعر أيضاً، لذا يرتفع السعر حتماً بينما يتوقف تغير الكمية على النسبة الأكبر."
+      },
+      {
+        id: 55, level: "hard", chapter: "equilibrium", type: "mcq",
+        q: "إذا فرضت الحكومة ضريبة غير مباشرة على منتج سلعة، فإن المستهلك يتحمل العبء الأكبر من الضريبة عندما يكون:",
+        options: ["الطلب أكثر مرونة من العرض", "الطلب أقل مرونة من العرض", "الطلب لا نهائي المرونة", "العرض عديم المرونة تماماً"],
+        answer: 1,
+        explanation: "القاعدة العامة: الطرف الأقل مرونة هو الأقل قدرة على الهروب من السلعة فيتحمل العبء الأكبر من الضريبة."
+      },
+      {
+        id: 56, level: "hard", chapter: "equilibrium", type: "mcq",
+        q: "إذا كان الطلب عديم المرونة تماماً (رأسياً)، وفُرضت ضريبة قدرها 10 جنيهات على الوحدة المنتجة، فإن السعر الذي يدفعه المستهلك:",
+        options: ["يرتفع بمقدار 5 جنيهات", "يرتفع بمقدار 10 جنيهات كاملة", "لا يتغير مطلقاً", "ينخفض بمقدار 10 جنيهات"],
+        answer: 1,
+        explanation: "لأن الطلب عديم المرونة تماماً، يتحمل المستهلك 100% من عبء الضريبة ويرتفع السعر بمقدار الضريبة بالكامل."
+      },
+      {
+        id: 57, level: "hard", chapter: "equilibrium", type: "mcq",
+        q: "إذا كان العرض عديم المرونة تماماً (رأسياً)، وفُرضت ضريبة قدرها 10 جنيهات على الوحدة، فمن يتحمل عبء الضريبة؟",
+        options: ["المستهلك بالكامل", "المنتج بالكامل", "مناصفة بينهما", "الحكومة"],
+        answer: 1,
+        explanation: "بما أن الكمية المعروضة ثابتة لا يستطيع المنتج تقليلها، فإنه يتحمل كامل الضريبة ولا يتغير السعر على المستهلك."
+      },
+      {
+        id: 58, level: "hard", chapter: "elasticity", type: "mcq",
+        q: "على منحنى الطلب الخطي سالب الميل، كلما تحركنا من أعلى المنحنى نحو أسفله فإن مرونة الطلب السعرية (بالقيمة المطلقة):",
+        options: ["تظل ثابتة لا تتغير", "تزداد تدريجياً", "تقل تدريجياً", "تساوي صفراً دائماً"],
+        answer: 2,
+        explanation: "رغم ثبات ميل الخط المستقيم (ΔQ/ΔP)، فإن النسبة (P/Q) تقل باستمرار عند النزول لأسفل (انخفاض السعر وزيادة الكمية)، فتقل المرونة."
+      },
+      {
+        id: 59, level: "hard", chapter: "elasticity", type: "mcq",
+        q: "عند منتصف منحنى الطلب الخطي سالب الميل بالضبط، تكون قيمة المرونة السعرية المطلقة:",
+        options: ["صفراً", "أقل من 1", "تساوي 1 (متكافئ المرونة)", "ما لا نهاية"],
+        answer: 2,
+        explanation: "عند نقطة المنتصف يكون الإيراد الكلي عند أقصى قيمة له، وتكون المرونة السعرية تساوي -1 (قيمتها المطلقة = 1)."
+      },
+      {
+        id: 60, level: "hard", chapter: "elasticity", type: "mcq",
+        q: "إذا كان منحنى العرض عبارة عن خط مستقيم يمر بنقطة الأصل ويميل بزاوية 30 درجة فقط مع المحور الأفقي، فإن مرونة العرض السعرية عند أي نقطة عليه تساوي:",
+        options: ["0.5", "1 (متكافئ المرونة)", "أكبر من 1", "أقل من 1"],
+        answer: 1,
+        explanation: "قاعدة رياضية مهمة: أي منحنى عرض خطي مستقيم يخرج من نقطة الأصل تكون مرونته مساوية للواحد الصحيح دائماً، بغض النظر عن زاوية ميله."
+      },
+      {
+        id: 61, level: "hard", chapter: "elasticity", type: "mcq",
+        q: "إذا قطع منحنى العرض الخطي المحور الرأسي (محور السعر) فوق نقطة الأصل، فإن مرونة العرض السعرية تكون:",
+        options: ["أقل من 1 (غير مرن)", "أكبر من 1 (مرن)", "تساوي 1 دائماً", "تساوي صفراً"],
+        answer: 1,
+        explanation: "عندما يقطع منحنى العرض محور السعر في الجزء الموجب، فإن P/Q تكون أكبر من الميل، مما يجعل مرونة العرض أكبر من 1 (مرن)."
+      },
+      {
+        id: 62, level: "hard", chapter: "elasticity", type: "mcq",
+        q: "إذا قطع منحنى العرض الخطي المحور الأفقي (محور الكمية) على يمين نقطة الأصل، فإن مرونة العرض السعرية تكون:",
+        options: ["أقل من 1 (غير مرن)", "أكبر من 1 (مرن)", "تساوي 1 دائماً", "لا نهائية"],
+        answer: 0,
+        explanation: "الخط المستقيم الذي يقطع محور الكمية في جزئه الموجب تكون مرونة العرض عليه دائماً أقل من 1 (غير مرن)."
+      },
+      {
+        id: 63, level: "hard", chapter: "elasticity", type: "mcq",
+        q: "احسب مرونة الطلب السعرية بطريقة النقطة المتوسطة (القوس) إذا تغير السعر من 10 إلى 20 والكمية من 60 إلى 40:",
+        options: ["-0.6", "-0.33", "-1.0", "-1.5"],
+        answer: 0,
+        explanation: "Ed(arc) = [(40-60)/(20-10)] × [(10+20)/(60+40)] = (-20/10) × (30/100) = (-2) × (0.3) = -0.6."
+      },
+      {
+        id: 64, level: "hard", chapter: "elasticity", type: "mcq",
+        q: "إذا كانت دالة الطلب Qd = 100 - 4P، فما هي مرونة الطلب السعرية عند السعر P = 10؟",
+        options: ["-0.67", "-1.5", "-0.4", "-2.5"],
+        answer: 0,
+        explanation: "عند P=10 تكون Q = 100 - 40 = 60. والمشتقة dQ/dP = -4. إذن Ed = -4 × (10/60) = -40/60 = -0.67."
+      },
+      {
+        id: 65, level: "hard", chapter: "elasticity", type: "mcq",
+        q: "في الدالة السابقة Qd = 100 - 4P، عند أي سعر يكون الطلب متكافئ المرونة (|Ed| = 1)؟",
+        options: ["P = 10", "P = 12.5", "P = 15", "P = 20"],
+        answer: 1,
+        explanation: "المرونة المتكافئة على الخط المستقيم تكون في المنتصف، وأقصى سعر (عندما Q=0) هو 25، إذن المنتصف عند P = 25 ÷ 2 = 12.5."
+      },
+      {
+        id: 66, level: "hard", chapter: "equilibrium", type: "mcq",
+        q: "إذا انخفض الطلب وزاد العرض معاً بنسبة متساوية (وكلاهما بنفس الميل)، فإن التوازن الجديد يشهد:",
+        options: ["انخفاض السعر وثبات الكمية", "ارتفاع السعر وثبات الكمية", "ثبات السعر وانخفاض الكمية", "انخفاض كل من السعر والكمية"],
+        answer: 0,
+        explanation: "كلا التغيرين يخفض السعر، بينما انخفاض الطلب يقلل الكمية وزيادة العرض ترفعها بنفس القدر، فتظل الكمية ثابتة وينخفض السعر."
+      },
+      {
+        id: 67, level: "hard", chapter: "supply", type: "mcq",
+        q: "في حالة فرض ضريبة غير مباشرة نوعية مقدارها (T) على كل وحدة مباعة، تصبح دالة العرض الجديدة بعد الضريبة:",
+        options: ["Qs = a + b(P + T)", "Qs = a + b(P - T)", "Qs = a - b(P + T)", "Qs = T + bP"],
+        answer: 1,
+        explanation: "المنتج لا يتسلم السعر بالكامل (P)، بل يتسلم صافي السعر بعد خصم الضريبة (P - T)، لذا يُعوَّض في دالة العرض بـ (P - T)."
+      },
+      {
+        id: 68, level: "hard", chapter: "supply", type: "mcq",
+        q: "إذا منحت الحكومة إعانة إنتاجية مقدارها (S) لكل وحدة مباعة، فإن دالة العرض الجديدة بعد الإعانة تصبح:",
+        options: ["Qs = a + b(P + S)", "Qs = a + b(P - S)", "Qs = a + bP - S", "لا تتغير"],
+        answer: 0,
+        explanation: "الإعانة تزيد السعر الصافي الذي يستلمه المنتج ليصبح (P + S)، مما ينقل منحنى العرض لليمين."
+      },
+      {
+        id: 69, level: "hard", chapter: "equilibrium", type: "mcq",
+        q: "من أهم النتائج السلبية للحد الأقصى للسعر على الشقق السكنية (تحديد الإيجارات تحت التوازن):",
+        options: ["فائض في المساكن المعروضة", "تدهور صيانة المساكن وعجز طويل الأجل في العرض", "زيادة البناء السكني فوراً", "انخفاض الطلب على السكن"],
+        answer: 1,
+        explanation: "تحديد الإيجار أقل من التوازن يقلل حافز الملاك للبناء والصيانة، فيزيد العجز السكني في الأجل الطويل."
+      },
+      {
+        id: 70, level: "hard", chapter: "elasticity", type: "tf",
+        q: "صواب أم خطأ: ميل منحنى الطلب هو نفسه مرونة الطلب السعرية.",
+        options: ["صح", "خطأ"],
+        answer: 1,
+        explanation: "الميل يقيس التغير المطلق (ΔP/ΔQ) وهو ثابت في الخط المستقيم، بينما المرونة تقيس التغيرات النسبية وتختلف من نقطة لأخرى."
+      },
+      {
+        id: 71, level: "hard", chapter: "elasticity", type: "tf",
+        q: "صواب أم خطأ: في الطلب لا نهائي المرونة (أفقي)، إذا رفع المنتج السعر ولو بقدر ضئيل تهبط الكمية المطلوبة إلى الصفر.",
+        options: ["صح", "خطأ"],
+        answer: 0,
+        explanation: "الطلب لا نهائي المرونة يعني وجود بدائل تامة، فأي زيادة سعرية تدفع كل المشترين للتحول للمنافسين."
+      },
+      {
+        id: 72, level: "hard", chapter: "demand", type: "tf",
+        q: "صواب أم خطأ: كل سلعة رديئة (دنيا) هي بالضرورة سلعة جيفن.",
+        options: ["صح", "خطأ"],
+        answer: 1,
+        explanation: "العكس هو الصحيح؛ كل سلعة جيفن هي سلعة دنيا، لكن ليس كل سلعة دنيا جيفن (لأن شرط جيفن أن يفوق أثر الدخل السلبي أثر الإحلال)."
+      },
+      {
+        id: 73, level: "hard", chapter: "equilibrium", type: "tf",
+        q: "صواب أم خطأ: تحديد حد أقصى للسعر أعلى من سعر التوازن يكون غير فعال (غير ملزم) ولا يؤثر على السوق.",
+        options: ["صح", "خطأ"],
+        answer: 0,
+        explanation: "لأن سعر التوازن يقع بالفعل أسفل السقف المسموح به، يستمر السوق في العمل عند نقطة التوازن دون أي عجز."
+      },
+      {
+        id: 74, level: "hard", chapter: "equilibrium", type: "tf",
+        q: "صواب أم خطأ: يتحقق التوازن تلقائياً عند وجود فائض طلب عبر انخفاض السعر.",
+        options: ["صح", "خطأ"],
+        answer: 1,
+        explanation: "فائض الطلب يضغط على السعر للارتفاع (وليس الانخفاض) حتى يتعادل الطلب والعرض."
+      },
+      {
+        id: 75, level: "hard", chapter: "elasticity", type: "tf",
+        q: "صواب أم خطأ: الاستفادة من الإعانة الحكومية تذهب بنصيب أكبر للطرف الأقل مرونة في السوق.",
+        options: ["صح", "خطأ"],
+        answer: 0,
+        explanation: "تماماً مثل توزيع عبء الضريبة؛ الطرف الأقل مرونة يحصل على النصيب الأكبر من منفعة الإعانة."
+      },
+
+      // -------------------- LEVEL 4: ADVANCED / APPLICATION (76 - 100) --------------------
+      {
+        id: 76, level: "advanced", chapter: "equilibrium", type: "mcq",
+        q: "إذا كانت Qd = 80 - 2P و Qs = 20 + P، فإذا فرضت الحكومة ضريبة 6 جنيهات على الوحدة تُحصّل من المنتج، فما هو السعر التوازني الجديد الذي يدفعه المستهلك؟",
+        options: ["20 جنيهاً", "22 جنيهاً", "24 جنيهاً", "26 جنيهاً"],
+        answer: 1,
+        explanation: "التوازن الأصلي: 80-2P = 20+P ← 3P=60 ← P=20. بعد الضريبة: Qs = 20+(P-6) = 14+P. التوازن الجديد: 80-2P = 14+P ← 3P=66 ← P=22."
+      },
+      {
+        id: 77, level: "advanced", chapter: "equilibrium", type: "mcq",
+        q: "في المسألة السابقة (ضريبة 6 جنيهات، وارتفاع سعر المستهلك من 20 إلى 22)، كم يتحمل كل من المستهلك والمنتج من الضريبة؟",
+        options: ["المستهلك 4، المنتج 2", "المستهلك 2، المنتج 4", "المستهلك 3، المنتج 3", "المستهلك 6، المنتج 0"],
+        answer: 1,
+        explanation: "ارتفع السعر على المستهلك بمقدار 2 جنيه فقط (22-20) فيتحمل 2 جنيه، بينما يتسلم المنتج 22-6=16 بدلاً من 20 فيتحمل 4 جنيهات."
+      },
+      {
+        id: 78, level: "advanced", chapter: "equilibrium", type: "mcq",
+        q: "ما هو إجمالي الحصيلة الضريبية للحكومة في المسألة السابقة (الضريبة = 6، والكمية الجديدة عند P=22)؟",
+        options: ["216 جنيهاً", "240 جنيهاً", "180 جنيهاً", "360 جنيهاً"],
+        answer: 0,
+        explanation: "الكمية الجديدة = 80 - 2(22) = 36 وحدة. الحصيلة الضريبية = الضريبة × الكمية = 6 × 36 = 216 جنيهاً."
+      },
+      {
+        id: 79, level: "advanced", chapter: "elasticity", type: "mcq",
+        q: "يمتلك تاجر سلعة ذات طلب غير مرن (|Ed| = 0.4)، فإذا قام برفع السعر بنسبة 10% فإن الإيراد الكلي:",
+        options: ["ينخفض بنحو 6%", "يزداد بنحو 6%", "يزداد بنحو 10%", "ينخفض بنحو 4%"],
+        answer: 1,
+        explanation: "رفع السعر 10% سيخفض الكمية بنسبة 0.4 × 10% = 4% فقط. وبذلك يكون صافي الأثر على الإيراد تقريباً (+10% - 4% = +6% زيادة)."
+      },
+      {
+        id: 80, level: "advanced", chapter: "elasticity", type: "mcq",
+        q: "تواجه شركة طلباً مرناً على منتجها (|Ed| = 2.5)، فإذا خفضت السعر بنسبة 4%، فماذا يحدث للكمية المطلوبة؟",
+        options: ["تنخفض بنسبة 10%", "ترتفع بنسبة 10%", "ترتفع بنسبة 4%", "تنخفض بنسبة 1.6%"],
+        answer: 1,
+        explanation: "نسبة التغير في الكمية = المرونة × نسبة التغير في السعر = -2.5 × (-4%) = +10% (زيادة)."
+      },
+      {
+        id: 81, level: "advanced", chapter: "demand", type: "mcq",
+        q: "إذا حدث انخفاض في سعر الألبان وفي نفس الوقت تم نشر تقرير طبي يشيد بفوائد الألبان، فما الأثر الأكيد في سوق الألبان؟",
+        options: ["تمدد على منحنى الطلب معاً", "تحرك على نفس المنحنى لأسفل بالإضافة لانتقال المنحنى لليمين", "انتقال المنحنى لليسار", "لا يتأثر التوازن"],
+        answer: 1,
+        explanation: "انخفاض السعر يسبب تحركاً لأسفل على نفس المنحنى (تمدد)، والتقرير الطبي الإيجابي يغير الأذواق فينقل المنحنى لليمين (زيادة طلب)."
+      },
+      {
+        id: 82, level: "advanced", chapter: "elasticity", type: "mcq",
+        q: "إذا انخفض سعر الدجاج بنسبة 20% فزادت الكمية المطلوبة من الأرز بنسبة 10% (مع ثبات سعر الأرز)، فإن مرونة الطلب التقاطعية بينهما تساوي:",
+        options: ["+0.5 (بديلتان)", "-0.5 (مكملتان)", "-2.0 (مكملتان)", "+2.0 (بديلتان)"],
+        answer: 1,
+        explanation: "Exy = +10% ÷ (-20%) = -0.5. الإشارة السالبة تدل على أنهما سلعتان مكملتان في الاستهلاك."
+      },
+      {
+        id: 83, level: "advanced", chapter: "equilibrium", type: "mcq",
+        q: "في سوق الطماطم، إذا زاد المعروض بشكل مفاجئ بسبب موسم حصاد قياسي (والطلب على الطماطم غير مرن)، فإن دخل المزارعين الإجمالي:",
+        options: ["يرتفع بشدة", "ينخفض (مفارقة الوفرة)", "يظل ثابتاً", "يتضاعف"],
+        answer: 1,
+        explanation: "لأن الطلب على المحاصيل الزراعية غير مرن، فإن زيادة العرض تخفض السعر بنسبة أكبر كثيراً من نسبة زيادة الكمية المباعة، فينخفض إيراد المزارعين."
+      },
+      {
+        id: 84, level: "advanced", chapter: "elasticity", type: "mcq",
+        q: "عند مقارنة منحنيَي طلب خطيَين يمران بنفس النقطة، فإن المنحنى الأكثر تسطحاً (الأقل انحداراً) عند تلك النقطة يكون:",
+        options: ["أقل مرونة", "أكثر مرونة", "نفس المرونة", "عديم المرونة"],
+        answer: 1,
+        explanation: "عند نفس النقطة (نفس P و Q)، تتوقف المرونة على مقلوب الميل (1/slope). المنحنى الأكثر تسطحاً ميله أصغر، فمقلوب ميله أكبر، أي أكثر مرونة."
+      },
+      {
+        id: 85, level: "advanced", chapter: "elasticity", type: "mcq",
+        q: "متى يصل الإيراد الكلي (TR = P × Q) إلى أقصى قيمة ممكنة له على منحنى الطلب الخطي؟",
+        options: ["عندما تكون |Ed| > 1", "عندما تكون |Ed| = 1", "عندما تكون |Ed| < 1", "عندما تكون |Ed| = 0"],
+        answer: 1,
+        explanation: "يكون الإيراد الكلي في قمته (نقطة المنتصف) عندما تصبح المرونة السعرية متكافئة (|Ed| = 1)."
+      },
+      {
+        id: 86, level: "advanced", chapter: "elasticity", type: "mcq",
+        q: "منحنى الطلب على سلعة ما يكون أقل مرونة إذا كان تعريف السلعة:",
+        options: ["ضيقاً جداً (مثل ماركة معينة من القهوة)", "واسعاً جداً (مثل المشروبات الساخنة عموماً)", "لا علاقة لتعريف السوق بالمرونة", "كمالية"],
+        answer: 1,
+        explanation: "كلما اتسع تعريف السوق (الغذاء عموماً مثلاً) قلّت البدائل المتاحة خارج الفئة، فيصبح الطلب أقل مرونة."
+      },
+      {
+        id: 87, level: "advanced", chapter: "equilibrium", type: "mcq",
+        q: "إذا كانت دالة الطلب Qd = 120 - 4P ودالة العرض Qs = 2P، وعند فرض ضريبة مبيعات تحول التوازن من P=20 إلى P=24، فكم تبلغ مرونة العرض السعرية مقارنة بالطلب؟",
+        options: ["الطلب أقل مرونة من العرض", "العرض أقل مرونة من الطلب", "لهما نفس المرونة", "لا يمكن التحديد"],
+        answer: 1,
+        explanation: "لو كانت الضريبة مثلاً 6 جنيهات (المستهلك يتحمل 4 والمنتج 2)، فعند ارتفاع السعر للمستهلك بنسبة أكبر من انخفاض سعر المنتج يكون الطلب أقل مرونة. (هنا مقارنة ميل: الطلب ميله |dQ/dP|=4 وهو أكبر استجابة، أي الطلب أكثر مرونة فيتحمل أقل نسبياً)."
+      },
+      {
+        id: 88, level: "advanced", chapter: "demand", type: "mcq",
+        q: "عند حدوث انخفاض في سعر السلعة (س) فقط، فإن الكمية التي ينفقها المستهلك عليها (الإنفاق الكلي) تزداد إذا كان الطلب:",
+        options: ["غير مرن", "مرناً", "عديم المرونة", "متكافئ المرونة"],
+        answer: 1,
+        explanation: "الإنفاق الكلي للمستهلك يساوي الإيراد الكلي للبائع (P × Q). وعند خفض السعر لا يزداد الإنفاق إلا إذا كان الطلب مرناً."
+      },
+      {
+        id: 89, level: "advanced", chapter: "equilibrium", type: "mcq",
+        q: "إذا قررت الحكومة منع استيراد منتج أجنبي منافس لمنتج محلي، فإن الأثر الفوري في سوق المنتج المحلي هو:",
+        options: ["انتقال عرض المنتج المحلي لليمين", "انتقال طلب المنتج المحلي لليمين وارتفاع سعره", "انخفاض سعر المنتج المحلي", "عدم تغير السوق"],
+        answer: 1,
+        explanation: "غياب البديل المستورد يحول المستهلكين نحو المنتج المحلي، فيزداد الطلب عليه (ينتقل لليمين) ويرتفع سعره التوازني وكميته."
+      },
+      {
+        id: 90, level: "advanced", chapter: "supply", type: "mcq",
+        q: "إذا كانت دالة عرض شركة هي Qs = -10 + 5P، فما هو أقل سعر تقبل عنده الشركة عرض أي كمية في السوق؟",
+        options: ["0 جنيه", "1 جنيه", "2 جنيه", "5 جنيهات"],
+        answer: 2,
+        explanation: "نضع Qs = 0 ← -10 + 5P = 0 ← 5P = 10 ← P = 2 جنيه."
+      },
+      {
+        id: 91, level: "advanced", chapter: "elasticity", type: "mcq",
+        q: "إذا زاد سعر السلعة (س) بنسبة 5% فارتفعت الكمية المعروضة منها بنسبة 15%، فإن العرض يكون:",
+        options: ["غير مرن (0.33)", "مرناً (3.0)", "متكافئ المرونة (1.0)", "عديم المرونة"],
+        answer: 1,
+        explanation: "مرونة العرض Es = 15% ÷ 5% = 3، وبما أنها أكبر من 1 فالعرض مرن."
+      },
+      {
+        id: 92, level: "advanced", chapter: "elasticity", type: "mcq",
+        q: "في حالة وجود فائض كبير في الطاقة الإنتاجية المعطلة داخل المصنع، تكون مرونة العرض السعرية عادةً:",
+        options: ["عديمة المرونة", "منخفضة جداً", "مرتفعة (مرن)", "سالبة"],
+        answer: 2,
+        explanation: "وجود طاقة معطلة يمكّن المصنع من زيادة الإنتاج سريعاً وبأقل تكلفة عند ارتفاع السعر، فتكون مرونة العرض مرتفعة."
+      },
+      {
+        id: 93, level: "advanced", chapter: "equilibrium", type: "mcq",
+        q: "إذا كان الطلب على الشقق السكنية في القاهرة شديد عدم المرونة في الأجل القصير، ثم انهار مبنى وأدى لانخفاض العرض، فإن الإيجارات:",
+        options: ["تنخفض قليلاً", "ترتفع بنسبة كبيرة جداً مع تغير طفيف في الكمية", "ترتفع بنسبة ضئيلة جداً", "تظل ثابتة"],
+        answer: 1,
+        explanation: "انخفاض العرض مع طلب غير مرن يترجم تقريباً بالكامل إلى قفزة سعرية حادة."
+      },
+      {
+        id: 94, level: "advanced", chapter: "demand", type: "mcq",
+        q: "إذا اعتبر المستهلك أن السلعتين (أ) و(ب) مكملتان تامتان، فما الإشارة المتوقعة لمرونة الطلب التقاطعية بينهما؟",
+        options: ["موجبة كبيرة", "سالبة", "صفر", "موجبة صغيرة"],
+        answer: 1,
+        explanation: "جميع السلع المكملة (وخاصة التامة منها) ترتبط بارتباط عكسي بين سعر إحداهما والكمية المطلوبة من الأخرى، فتكون مرونتها التقاطعية سالبة."
+      },
+      {
+        id: 95, level: "advanced", chapter: "elasticity", type: "mcq",
+        q: "ميزة حساب المرونة بطريقة النقطة المتوسطة (مرونة القوس) مقارنة بنقطة البداية هي أنها:",
+        options: ["أسهل في الضرب", "تعطي نفس القيمة سواء ارتفع السعر أو انخفض بين نفس النقطتين", "تكون موجبة دائماً", "تُستخدم للعرض فقط"],
+        answer: 1,
+        explanation: "مرونة القوس تحل مشكلة اختلاف القيمة عند عكس اتجاه تغير السعر (من P1 إلى P2 أو العكس) لأنها تقسم على المتوسط."
+      },
+      {
+        id: 96, level: "advanced", chapter: "elasticity", type: "tf",
+        q: "صواب أم خطأ: إذا كانت مرونة الطلب الدخلية تساوي +1.5، فإن السلعة تحتل نصيباً متزايداً من ميزانية المستهلك كلما زاد دخله.",
+        options: ["صح", "خطأ"],
+        answer: 0,
+        explanation: "السلع الكمالية (Ey > 1) يرتفع الإنفاق عليها بنسبة أسرع من ارتفاع الدخل، وبالتالي تزداد نسبتها من ميزانية المستهلك."
+      },
+      {
+        id: 97, level: "advanced", chapter: "equilibrium", type: "tf",
+        q: "صواب أم خطأ: عندما يكون الطلب على سلعة ما لا نهائي المرونة، فإن كامل عبء الضريبة يقع على عاتق المنتج.",
+        options: ["صح", "خطأ"],
+        answer: 0,
+        explanation: "لأن المستهلك لا يقبل بأي زيادة في السعر مطلقاً (يرحل للمنافسين)، فيضطر المنتج لتحمل كامل الضريبة."
+      },
+      {
+        id: 98, level: "advanced", chapter: "demand", type: "tf",
+        q: "صواب أم خطأ: التحول الإيجابي في أذواق المستهلكين نحو سلعة ما يؤدي إلى انخفاض كمية التوازن إذا ظل العرض ثابتاً.",
+        options: ["صح", "خطأ"],
+        answer: 1,
+        explanation: "تحسن الأذواق يزيد الطلب (ينتقل لليمين)، مما يرفع كل من سعر التوازن وكمية التوازن."
+      },
+      {
+        id: 99, level: "advanced", chapter: "supply", type: "tf",
+        q: "صواب أم خطأ: في السلع سريعة التلف، تكون مرونة العرض في الفترة القصيرة جداً منخفضة للغاية أو معدومة.",
+        options: ["صح", "خطأ"],
+        answer: 0,
+        explanation: "لا يمكن تخزين السلعة سريعة التلف للتحكم في الكمية المعروضة، فيضطر المنتج لبيعها بالسعر السائد (مرونة تقترب من الصفر)."
+      },
+      {
+        id: 100, level: "advanced", chapter: "elasticity", type: "tf",
+        q: "صواب أم خطأ: إذا كانت مرونة الطلب السعرية = -1، فإن رفع السعر بنسبة 15% يقلل الكمية المطلوبة بنسبة 15% تقريباً ويحفظ الإيراد الكلي ثابتاً.",
+        options: ["صح", "خطأ"],
+        answer: 0,
+        explanation: "هذا هو جوهر الطلب متكافئ المرونة: نسبة التغير العكسي في الكمية تعادل تماماً نسبة التغير في السعر فيبقى الإيراد ثابتاً."
+      }
+    ];
+
+    // =========================================================================
+    // STATE MANAGEMENT
+    // =========================================================================
+    let userAnswers = {}; // { questionId: selectedOptionIndex }
+    let mistakesOnly = false;
+
+    const LEVEL_LABELS = {
+      easy: { text: "سهل", class: "bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300" },
+      medium: { text: "متوسط", class: "bg-blue-100 text-blue-700 dark:bg-blue-900/40 dark:text-blue-300" },
+      hard: { text: "صعب", class: "bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300" },
+      advanced: { text: "مستويات عليا", class: "bg-purple-100 text-purple-700 dark:bg-purple-900/40 dark:text-purple-300" }
+    };
+
+    const CHAPTER_LABELS = {
+      demand: "الفصل 3: الطلب",
+      supply: "الفصل 4: العرض",
+      equilibrium: "الفصل 5: التوازن",
+      elasticity: "الفصل 6: المرونات"
+    };
+
+    // =========================================================================
+    // NAVIGATION & THEME
+    // =========================================================================
+    function switchTab(tab) {
+      const reviewSection = document.getElementById('tab-review');
+      const quizSection = document.getElementById('tab-quiz');
+
+      const navReviewDesk = document.getElementById('nav-review-desk');
+      const navQuizDesk = document.getElementById('nav-quiz-desk');
+      const navReviewMob = document.getElementById('nav-review-mob');
+      const navQuizMob = document.getElementById('nav-quiz-mob');
+
+      if (tab === 'review') {
+        reviewSection.classList.remove('hidden');
+        quizSection.classList.add('hidden');
+        // Desktop styles
+        navReviewDesk.className = "px-4 py-1.5 rounded-lg text-sm font-bold transition bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-300 shadow-sm";
+        navQuizDesk.className = "px-4 py-1.5 rounded-lg text-sm font-bold transition text-slate-600 dark:text-slate-300 hover:text-indigo-600";
+        // Mobile styles
+        navReviewMob.className = "flex-1 py-2 rounded-xl text-sm font-bold transition bg-indigo-600 text-white shadow-sm";
+        navQuizMob.className = "flex-1 py-2 rounded-xl text-sm font-bold transition bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-200";
+      } else {
+        reviewSection.classList.add('hidden');
+        quizSection.classList.remove('hidden');
+        navQuizDesk.className = "px-4 py-1.5 rounded-lg text-sm font-bold transition bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-300 shadow-sm";
+        navReviewDesk.className = "px-4 py-1.5 rounded-lg text-sm font-bold transition text-slate-600 dark:text-slate-300 hover:text-indigo-600";
+        navQuizMob.className = "flex-1 py-2 rounded-xl text-sm font-bold transition bg-indigo-600 text-white shadow-sm";
+        navReviewMob.className = "flex-1 py-2 rounded-xl text-sm font-bold transition bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-200";
+        renderQuestions();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      const icon = document.getElementById('theme-icon');
+      if (html.classList.contains('dark')) {
+        html.classList.remove('dark');
+        icon.textContent = '🌙';
+      } else {
+        html.classList.add('dark');
+        icon.textContent = '☀️';
+      }
+    }
+
+    // =========================================================================
+    // STATS & PROGRESS
+    // =========================================================================
+    function updateStats() {
+      const answeredIds = Object.keys(userAnswers).map(Number);
+      let correct = 0;
+      let wrong = 0;
+
+      answeredIds.forEach(id => {
+        const q = QUESTIONS.find(item => item.id === id);
+        if (q) {
+          if (userAnswers[id] === q.answer) correct++;
+          else wrong++;
+        }
+      });
+
+      const totalAnswered = correct + wrong;
+      const accuracy = totalAnswered > 0 ? Math.round((correct / totalAnswered) * 100) : 0;
+      const progress = Math.round((totalAnswered / QUESTIONS.length) * 100);
+
+      document.getElementById('stat-correct').textContent = correct;
+      document.getElementById('stat-wrong').textContent = wrong;
+      document.getElementById('stat-answered').textContent = `${totalAnswered} / ${QUESTIONS.length}`;
+      document.getElementById('stat-accuracy').textContent = `${accuracy}%`;
+      document.getElementById('progress-bar').style.width = `${progress}%`;
+      document.getElementById('progress-text').textContent = `${progress}%`;
+      document.getElementById('btn-mistakes').textContent = mistakesOnly
+        ? `عرض جميع الأسئلة (${wrong} أخطاء)`
+        : `مراجعة أخطائي فقط (${wrong})`;
+    }
+
+    // =========================================================================
+    // RENDER QUESTIONS
+    // =========================================================================
+    function renderQuestions() {
+      const levelFilter = document.getElementById('filter-level').value;
+      const chapterFilter = document.getElementById('filter-chapter').value;
+      const container = document.getElementById('questions-container');
+
+      const filtered = QUESTIONS.filter(q => {
+        if (levelFilter !== 'all' && q.level !== levelFilter) return false;
+        if (chapterFilter !== 'all' && q.chapter !== chapterFilter) return false;
+        if (mistakesOnly) {
+          const ans = userAnswers[q.id];
+          return ans !== undefined && ans !== q.answer;
+        }
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white dark:bg-slate-900 rounded-2xl p-10 text-center border border-slate-200 dark:border-slate-800">
+            <div class="text-4xl mb-3">${mistakesOnly ? '🎉' : '🔍'}</div>
+            <h3 class="text-lg font-extrabold text-slate-800 dark:text-white mb-1">
+              ${mistakesOnly ? 'لا توجد أخطاء لمراجعتها حالياً!' : 'لا توجد أسئلة مطابقة للفلاتر المختارة'}
+            </h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400">
+              ${mistakesOnly ? 'ممتاز! واصل حل بقية الأسئلة أو قم بإلغاء وضع مراجعة الأخطاء.' : 'جرّب تغيير المستوى أو الفصل.'}
+            </p>
+          </div>
+        `;
+        return;
+      }
+
+      const letters = ['أ', 'ب', 'ج', 'د'];
+
+      container.innerHTML = filtered.map(q => {
+        const userAns = userAnswers[q.id];
+        const isAnswered = userAns !== undefined;
+        const isCorrect = isAnswered && userAns === q.answer;
+        const lvl = LEVEL_LABELS[q.level];
+
+        const optionsHtml = q.options.map((opt, idx) => {
+          let btnClasses = "option-btn w-full text-right p-3.5 rounded-xl border text-sm font-semibold flex items-start gap-3 ";
+          if (!isAnswered) {
+            btnClasses += "bg-slate-50 dark:bg-slate-800/50 border-slate-200 dark:border-slate-700 hover:border-indigo-500 hover:bg-indigo-50 dark:hover:bg-indigo-950/40 text-slate-800 dark:text-slate-100 cursor-pointer";
+          } else {
+            if (idx === q.answer) {
+              btnClasses += "bg-emerald-50 dark:bg-emerald-950/50 border-emerald-500 text-emerald-900 dark:text-emerald-200 font-bold";
+            } else if (idx === userAns && userAns !== q.answer) {
+              btnClasses += "bg-rose-50 dark:bg-rose-950/50 border-rose-500 text-rose-900 dark:text-rose-200";
+            } else {
+              btnClasses += "bg-slate-50 dark:bg-slate-800/30 border-slate-200 dark:border-slate-800 text-slate-400 dark:text-slate-500 opacity-75";
+            }
+          }
+
+          const badge = q.type === 'tf'
+            ? (idx === 0 ? '✓' : '✕')
+            : letters[idx];
+
+          return `
+            <button ${isAnswered ? 'disabled' : ''} onclick="selectAnswer(${q.id}, ${idx})" class="${btnClasses}">
+              <span class="shrink-0 w-6 h-6 rounded-lg flex items-center justify-center text-xs font-extrabold ${
+                isAnswered && idx === q.answer ? 'bg-emerald-600 text-white' :
+                isAnswered && idx === userAns && userAns !== q.answer ? 'bg-rose-600 text-white' :
+                'bg-white dark:bg-slate-700 border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200'
+              }">${badge}</span>
+              <span class="leading-relaxed">${opt}</span>
+            </button>
+          `;
+        }).join('');
+
+        const feedbackHtml = isAnswered ? `
+          <div class="mt-4 p-4 rounded-xl border text-sm leading-relaxed animate-fadeIn ${
+            isCorrect
+              ? 'bg-emerald-50 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-800/60 text-emerald-900 dark:text-emerald-200'
+              : 'bg-rose-50 dark:bg-rose-950/30 border-rose-200 dark:border-rose-800/60 text-rose-900 dark:text-rose-200'
+          }">
+            <div class="font-extrabold mb-1 flex items-center gap-2">
+              <span>${isCorrect ? '✅ إجابة صحيحة!' : '❌ إجابة خاطئة'}</span>
+              ${!isCorrect ? `<span class="text-xs font-bold px-2 py-0.5 rounded bg-emerald-600 text-white">الصواب: ${q.options[q.answer]}</span>` : ''}
+            </div>
+            <p><strong>البرهان العلمي:</strong> ${q.explanation}</p>
+          </div>
+        ` : '';
+
+        return `
+          <article id="question-card-${q.id}" class="bg-white dark:bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-extrabold">سؤال ${q.id}</span>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-bold ${lvl.class}">${lvl.text}</span>
+                <span class="px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300 text-xs font-bold">${CHAPTER_LABELS[q.chapter]}</span>
+              </div>
+              <span class="text-[11px] font-bold text-slate-400">${q.type === 'tf' ? 'صواب / خطأ' : 'اختيار من متعدد'}</span>
+            </div>
+
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-relaxed mb-4">
+              ${q.q}
+            </h3>
+
+            <div class="grid grid-cols-1 ${q.type === 'tf' ? 'sm:grid-cols-2' : 'sm:grid-cols-2'} gap-2.5">
+              ${optionsHtml}
+            </div>
+
+            ${feedbackHtml}
+          </article>
+        `;
+      }).join('');
+    }
+
+    function selectAnswer(questionId, optionIndex) {
+      if (userAnswers[questionId] !== undefined) return;
+      userAnswers[questionId] = optionIndex;
+      updateStats();
+      renderQuestions();
+    }
+
+    function toggleMistakesOnly() {
+      mistakesOnly = !mistakesOnly;
+      const btn = document.getElementById('btn-mistakes');
+      if (mistakesOnly) {
+        btn.className = "px-4 py-2 rounded-xl text-sm font-bold bg-rose-600 text-white border border-rose-600 hover:bg-rose-700 transition";
+      } else {
+        btn.className = "px-4 py-2 rounded-xl text-sm font-bold bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800/60 hover:bg-rose-100 dark:hover:bg-rose-900/50 transition";
+      }
+      updateStats();
+      renderQuestions();
+    }
+
+    function resetQuiz() {
+      document.getElementById('reset-modal').classList.remove('hidden');
+    }
+
+    function closeResetModal() {
+      document.getElementById('reset-modal').classList.add('hidden');
+    }
+
+    function confirmResetQuiz() {
+      userAnswers = {};
+      mistakesOnly = false;
+      closeResetModal();
+      updateStats();
+      renderQuestions();
+    }
+
+    // Initialize
+    window.addEventListener('DOMContentLoaded', () => {
+      updateStats();
+    });
+  </script>
+</body>
+</html>
